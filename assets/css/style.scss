@@ -1,0 +1,76 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+body {
+  background: #faf9f6;
+  color: #444;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.wrapper {
+  max-width: 1100px;
+  width: 100%;
+}
+
+header {
+  width: 250px;
+}
+
+section {
+  width: 68%;
+}
+
+h1, h2, h3 {
+  color: #202020;
+  letter-spacing: -0.5px;
+}
+
+h1 {
+  font-size: 34px;
+}
+
+h2 {
+  margin-top: 32px;
+}
+
+h3 {
+  font-size: 21px;
+}
+
+a {
+  color: #426b62;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #203d36;
+}
+
+hr {
+  background: #dcdad4;
+  margin: 30px 0;
+}
+
+strong {
+  color: #426b62;
+}
+
+footer {
+  font-size: 12px;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+@media screen and (max-width: 960px) {
+  header, section, footer {
+    width: auto;
+    position: static;
+    float: none;
+  }
+}
