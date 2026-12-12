@@ -29,7 +29,9 @@ at the Museum of Modern Art (MoMA), exploring
 gender, nationality, and historical trends
 through publicly available data.
 
-*Currently in development.*
+[Read the Investigation](moma-investigation/article.md) ·
+[Methodology](moma-investigation/methodology.md) ·
+[View Python Analysis](https://github.com/TadiosEyasu/TadiosEyasu.github.io/blob/main/moma-investigation/investigation.ipynb)
 
 ---
 
